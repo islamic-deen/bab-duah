@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- وسوم SEO الأساسية -->
+    <meta name="description" content="تصفح مجموعة متنوعة من الأدعية والأذكار الإسلامية المختارة بعناية. أدعية مستجابة وأذكار يومية من مصادر إسلامية معتمدة">
+    <meta name="keywords" content="أدعية, أذكار, دعاء, اذكار الصباح, اذكار المساء, أدعية مستجابة, أدعية قصيرة, فضائل الأدعية, الأدعية الإسلامية">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://rk1ultseyxgs.space.minimax.io/category.html">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rk1ultseyxgs.space.minimax.io/category.html">
+    <meta property="og:title" content="الأدعية والأذكار الإسلامية المختارة">
+    <meta property="og:description" content="تصفح مجموعة متنوعة من الأدعية والأذكار الإسلامية المختارة من مصادر معتمدة">
+    <meta property="og:image" content="https://rk1ultseyxgs.space.minimax.io/images/thumbnail.svg">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="الأدعية والأذكار الإسلامية">
+    <meta name="twitter:description" content="مجموعة متنوعة من الأدعية والأذكار الإسلامية">
+    
+    <title>الأدعية والأذكار - بوابة الأدعية الإسلامية</title>
+    
+    <!-- الخطوط العربية المحسنة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700&family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header class="header">
+        <div class="header-top">
+            <div class="logo">
+                <div class="logo-icon" aria-label="رمز إسلامي">☪</div>
+                <div class="logo-text">
+                    بوابة <span>الأدعية</span>
+                </div>
+            </div>
+            
+            <!-- شريط البحث -->
+            <div class="search-container">
+                <div class="search-wrapper">
+                    <input type="search" id="search-input" class="search-input" 
+                           placeholder="ابحث عن دعاء أو ذكر..." 
+                           aria-label="البحث في الأدعية والأذكار"
+                           autocomplete="off">
+                    <button class="search-btn" onclick="handleSearchClick()" aria-label="بحث">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                        </svg>
+                    </button>
+                </div>
+                <div id="search-results" class="search-results" role="listbox" aria-label="نتائج البحث"></div>
+            </div>
+            
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="قائمة التنقل" aria-expanded="false">☰</button>
+        </div>
+        
+        <!-- القائمة الرئيسية -->
+        <nav class="main-nav" id="main-nav" aria-label="قائمة التنقل الرئيسية">
+            <ul class="nav-list">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="#books">الكتب والمراجع</a></li>
+                <li><a href="search.html">البحث المتقدم</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- رأس الصفحة -->
+    <section class="page-header">
+        <h1 id="page-title">تحميل...</h1>
+        <nav class="breadcrumb" aria-label="مسار التنقل">
+            <a href="index.html">الرئيسية</a>
+            <span>/</span>
+            <a id="breadcrumb-section" href="#">القسم</a>
+            <span>/</span>
+            <span id="breadcrumb-category">التصنيف</span>
+        </nav>
+    </section>
+
+    <!-- الأدعية -->
+    <main>
+        <section id="prayers-container" class="categories-grid" aria-label="الأدعية والأذكار">
+            <div class="loading" role="status">
+                <div class="loading-spinner"></div>
+                <p>جاري تحميل الأدعية...</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- التذييل -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>روابط سريعة</h4>
+                <nav aria-label="روابط سريعة">
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="search.html">البحث في الأدعية</a></li>
+                        <li><a href="#books">الكتب والمراجع</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-section">
+                <h4>المصادر والمراجع</h4>
+                <ul>
+                    <li><a href="section.html?id=1">مفاتيح الجنان</a></li>
+                    <li><a href="section.html?id=4">الصحيفة السجادية</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>عن الموقع</h4>
+                <ul>
+                    <li><a href="#">من نحن</a></li>
+                    <li><a href="#">اتصل بنا</a></li>
+                    <li><a href="#">سياسة الخصوصية</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>جميع الحقوق محفوظة © 2025 بوابة الأدعية والأذكار الإسلامية</p>
+        </div>
+    </footer>
+
+    <!-- ملفات JavaScript -->
+    <script src="js/data.json"></script>
+    <script src="js/app.js"></script>
+    <script src="js/search.js"></script>
+    
+    <script>
+        // تخصيص تهيئة صفحة التصنيف
+        function initCategoryPageCustom() {
+            const params = new URLSearchParams(window.location.search);
+            const sectionId = parseInt(params.get('section')) || 1;
+            const categoryId = parseInt(params.get('cat')) || 1;
+            
+            // تحميل البيانات
+            fetch('js/data.json')
+                .then(response => response.json())
+                .then(data => {
+                    allData = data;
+                    
+                    const section = allData.sections.find(s => s.id === sectionId);
+                    const category = allData.categories.find(c => c.id === categoryId);
+                    
+                    if (!section || !category) {
+                        document.getElementById('prayers-container').innerHTML = `
+                            <div class="error-message">
+                                <h2>التصنيف غير موجود</h2>
+                                <p>يرجى العودة للصفحة الرئيسية</p>
+                            </div>
+                        `;
+                        return;
+                    }
+                    
+                    // تحديث عنوان الصفحة ل SEO
+                    document.title = `${category.name} - بوابة الأدعية والأذكار`;
+                    
+                    // تحديث التعداد التشعبي
+                    document.getElementById('breadcrumb-section').textContent = section.title;
+                    document.getElementById('breadcrumb-section').href = `section.html?id=${sectionId}`;
+                    document.getElementById('breadcrumb-category').textContent = category.name;
+                    document.getElementById('page-title').textContent = category.name;
+                    
+                    // عرض الأدعية
+                    const container = document.getElementById('prayers-container');
+                    const prayersInCategory = allData.prayers
+                        .filter(p => p.category_id === categoryId)
+                        .sort((a, b) => a.sort_order - b.sort_order);
+                    
+                    container.innerHTML = '';
+                    
+                    if (prayersInCategory.length === 0) {
+                        container.innerHTML = `
+                            <div style="grid-column:1/-1;text-align:center;padding:50px;color:var(--text-light);">
+                                <h3>لا توجد أدعية في هذا التصنيف حالياً</h3>
+                                <p>يرجى التحقق من تصنيف آخر</p>
+                            </div>
+                        `;
+                        return;
+                    }
+                    
+                    prayersInCategory.forEach(prayer => {
+                        const card = document.createElement('article');
+                        card.className = 'category-card';
+                        card.setAttribute('role', 'listitem');
+                        card.onclick = () => window.location.href = `prayer.html?cat=${categoryId}&id=${prayer.id}`;
+                        card.innerHTML = `
+                            <h3>${prayer.title}</h3>
+                            <p>${prayer.subtitle || 'دعاء من الأدعية المختارة'}</p>
+                        `;
+                        container.appendChild(card);
+                    });
+                })
+                .catch(error => {
+                    console.error('خطأ:', error);
+                    document.getElementById('prayers-container').innerHTML = `
+                        <div class="error-message">
+                            <h2>حدث خطأ</h2>
+                            <p>يرجى تحديث الصفحة</p>
+                        </div>
+                    `;
+                });
+        }
+        
+        // دالة البحث
+        function handleSearchClick() {
+            const query = document.getElementById('search-input').value.trim();
+            if (query.length >= 2) {
+                window.location.href = `search.html?q=${encodeURIComponent(query)}`;
+            }
+        }
+        
+        // قائمة الجوال
+        function toggleMobileMenu() {
+            const nav = document.getElementById('main-nav');
+            const btn = document.querySelector('.mobile-menu-btn');
+            nav.classList.toggle('active');
+            const isExpanded = nav.classList.contains('active');
+            btn.setAttribute('aria-expanded', isExpanded);
+        }
+        
+        // استدعاء تهيئة الصفحة
+        document.addEventListener('DOMContentLoaded', initCategoryPageCustom);
+    </script>
+</body>
+</html>

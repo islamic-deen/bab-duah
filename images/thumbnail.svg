@@ -1,0 +1,65 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <!-- خلفية متدرجة -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1B5E20"/>
+      <stop offset="50%" style="stop-color:#2E7D32"/>
+      <stop offset="100%" style="stop-color:#4CAF50"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#D4AF37"/>
+      <stop offset="100%" style="stop-color:#F4C430"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- خلفية المستطيل -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  
+  <!-- زخرفة إسلامية -->
+  <g opacity="0.1" fill="#ffffff">
+    <circle cx="100" cy="100" r="80"/>
+    <circle cx="1100" cy="530" r="80"/>
+    <circle cx="150" cy="550" r="60"/>
+    <circle cx="1050" cy="80" r="60"/>
+  </g>
+  
+  <!-- رمز الهلال والنجمة -->
+  <g transform="translate(600, 200)">
+    <circle cx="0" cy="0" r="80" fill="url(#goldGrad)"/>
+    <text x="0" y="30" text-anchor="middle" font-size="80" fill="#1B5E20">☪</text>
+  </g>
+  
+  <!-- عنوان رئيسي -->
+  <text x="600" y="350" text-anchor="middle" font-family="'Noto Sans Arabic', Arial, sans-serif" font-size="52" font-weight="bold" fill="#ffffff">
+    بوابة الأدعية والأذكار
+  </text>
+  
+  <!-- عنوان فرعي -->
+  <text x="600" y="410" text-anchor="middle" font-family="'Noto Sans Arabic', Arial, sans-serif" font-size="32" fill="rgba(255,255,255,0.9)">
+    موسوعة الأدعية الإسلامية المستجابة
+  </text>
+  
+  <!-- خط فاصل -->
+  <rect x="200" y="450" width="800" height="3" fill="url(#goldGrad)" rx="2"/>
+  
+  <!-- إحصائيات -->
+  <g transform="translate(150, 520)">
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#D4AF37">500+</text>
+    <text x="0" y="50" font-family="'Noto Sans Arabic', Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.8)">دعاء</text>
+  </g>
+  
+  <g transform="translate(400, 520)">
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#D4AF37">35+</text>
+    <text x="0" y="50" font-family="'Noto Sans Arabic', Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.8)">تصنيف</text>
+  </g>
+  
+  <g transform="translate(650, 520)">
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#D4AF37">5</text>
+    <text x="0" y="50" font-family="'Noto Sans Arabic', Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.8)">أقسام</text>
+  </g>
+  
+  <g transform="translate(900, 520)">
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#D4AF37">2</text>
+    <text x="0" y="50" font-family="'Noto Sans Arabic', Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.8)">كتب</text>
+  </g>
+</svg>
